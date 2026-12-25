@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Canon, Inc. official USB-IF Vendor ID = 0x04A9 (decimal 1193).
+        We intentionally DO NOT hardcode an unverified monochrome iR3225 PID.
+        Instead, we filter by USB Printing Class (class=7, subclass=1) and
+        verify the exact model & active PDLs via IEEE 1284 GET_DEVICE_ID (0xA1 / 0x00).
+        Color imageRUNNER models (e.g., iR Cxxxx) are rejected in Ieee1284Parser.kt.
+    -->
+    <usb-device vendor-id="1193" class="7" subclass="1" />
+    <usb-device class="7" subclass="1" protocol="2" />
+    <usb-device class="7" subclass="1" protocol="1" />
+</resources>

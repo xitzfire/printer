@@ -1,0 +1,2 @@
+-keep class com.otgprintpro.data.** { *; }
+-keep class com.otgprintpro.usb.** { *; }

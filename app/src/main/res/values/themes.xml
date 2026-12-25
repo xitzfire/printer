@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.OTGPrintPro" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF070B14</item>
+        <item name="android:navigationBarColor">#FF070B14</item>
+    </style>
+</resources>

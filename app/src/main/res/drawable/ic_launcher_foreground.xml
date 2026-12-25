@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Printer top tray -->
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M36,28h36v14h-36z" />
+    <!-- Printer body -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M26,42h56c2.2,0 4,1.8 4,4v22c0,2.2 -1.8,4 -4,4h-8v-10h-40v10h-8c-2.2,0 -4,-1.8 -4,-4v-22c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Status dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,49m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <!-- Paper output -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M38,60h32v20h-32z" />
+    <!-- Print lines -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M43,66h22v2.5h-22zM43,72h16v2.5h-16z" />
+</vector>
